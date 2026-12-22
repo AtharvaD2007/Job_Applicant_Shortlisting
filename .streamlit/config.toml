@@ -1,0 +1,10 @@
+# Soft pastel light theme for the app (applies whatever the browser's dark/light setting is)
+[theme]
+base = "light"
+primaryColor = "#7d95cc"
+backgroundColor = "#f7f8fc"
+secondaryBackgroundColor = "#eef1f8"
+textColor = "#2f3a52"
+
+[client]
+toolbarMode = "minimal"
